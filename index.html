@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEu site com videos</title>
+</head>
+
+<style>
+/* Estilo CSS */
+body{ font-family: Arial, Helvetica, sans-serif;} /*Define a fonte do site*/
+
+a { /*Estilo das âncoras*/
+
+    text-decoration: none; /*Remove o sublinhado padrão*/
+    color: rgb(255, 0, 0); /*Cor do links*/
+
+}
+
+a:hover {
+
+    color: blue; /* Cor ao passar o mouse*/ 
+    text-decoration: underline; /*Sublinha ao passar o mouse*/
+
+}
+
+
+
+</style>
+
+<body>
+     
+<!--Conteudo visivel da pagina-->
+
+
+<nav> <!--Menu de navegação-->
+
+<a href="index.html">Início</a>
+<!--Link para a propria pagina inicial-->
+
+<a href="contato.html">contato</a>
+<!--Link para outra pagina do site-->
+
+
+<a href="https://www.google.com">Google</a>
+<!--Link Externo, abre uma nova aba-->
+</nav>
+
+
+
+
+<h2>Assista nossos videos</h2>
+
+<!--Subtitulo da seção de video-->
+
+<video width="400" controls> 
+    
+    <!--Inserção do video, largura de 400px, com controles de play e pause -->
+
+    <source src="video.mp4" type="video/mp4">
+    Seu vídeo não suporta em html5
+    <!--Caminho do vídeo (arquivo esta no mesmo local) Mensagem exibida se o navegador não suportar o video-->
+
+
+</video>
+<!-- Seção para download de arquivo-->
+<h2>Baixei aqui o material:</h2>
+
+<!--Link que baixa diretamente o arquivo.pdf-->
+<a href="arquivo.pdf" download >Clique aqui para baixar </a>
+
+<h2> Ir para o rodapé </h2>
+<!--seção que mostra Link para Âncora-->
+<a href="#rodapé">Clique aqui</a><!--link que leva até o rodapé da pagina-->
+
+
+
+
+
+
+
+
+<!--Espaço grande para facilitar o Scrool até o rodapé-->
+
+<p style="margin-top: 600px;" id="rodapé">Este é o rodapé do site</p>
+<!--Texto estilizado com CSS inline, incorporado no código, texto esta marcando com ID"rodapé", destino de âncora-->
+</body>
+</html>
